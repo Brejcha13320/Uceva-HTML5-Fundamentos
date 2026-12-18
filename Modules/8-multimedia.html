@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!--
+      ================================================================
+      MÓDULO 8 · MULTIMEDIA
+      ================================================================
+      Al terminar, el estudiante puede:
+        - Insertar audio y video con los controles nativos del navegador.
+        - Incrustar contenido de otro sitio (un mapa, un video de YouTube) con iframe.
+
+      Contexto: antes de HTML5 se necesitaban plugins como Flash.
+      Hoy el navegador reproduce audio y video por sí solo.
+
+      Nota: los ejemplos usan archivos de muestra públicos de MDN, así que
+      necesitan conexión a internet. En el taller usarás tus propios archivos
+      con rutas relativas (por ejemplo: media/mi-video.mp4).
+      ================================================================
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 8 · Multimedia</title>
+
+    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+         No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
+         Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+
+</head>
+
+<body>
+
+    <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
+    <main>
+
+        <h1>Multimedia en HTML5</h1>
+
+        <!-- ================================================================
+             <video>
+             - controls: muestra los botones de reproducir, pausa, volumen, pantalla completa.
+               Sin controls, el video aparece pero el usuario no puede manejarlo.
+             - <source>: el archivo. Se pueden poner varios formatos; el navegador
+               usa el primero que sea capaz de reproducir.
+             - type: el formato del archivo, para que el navegador no tenga que descargarlo
+               para averiguarlo.
+             - El texto dentro de <video> solo aparece si el navegador no soporta video.
+             Otros atributos útiles: muted (sin sonido), loop (repetir), poster (imagen de portada).
+             Evita autoplay con sonido: los navegadores lo bloquean y molesta al usuario.
+             ================================================================ -->
+        <h2>Video</h2>
+        <video controls width="400">
+            <source src="https://developer.mozilla.org/shared-assets/videos/flower.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+        </video>
+
+        <!-- ================================================================
+             <audio>: funciona igual que video, pero sin imagen.
+             ================================================================ -->
+        <h2>Audio</h2>
+        <audio controls>
+            <source src="https://developer.mozilla.org/shared-assets/audio/t-rex-roar.mp3" type="audio/mpeg">
+            Tu navegador no puede reproducir este audio.
+        </audio>
+
+        <!-- ================================================================
+             <iframe>: muestra una página de OTRO sitio dentro de la nuestra.
+             - title es obligatorio por accesibilidad: describe qué contiene.
+             - Aquí incrustamos un mapa de OpenStreetMap de Tuluá.
+
+             PARA INSERTAR UN VIDEO DE YOUTUBE:
+               1. Abre el video en YouTube y pulsa "Compartir".
+               2. Elige "Insertar" y copia el código <iframe>.
+               3. Pégalo aquí. La dirección tiene la forma:
+                  https://www.youtube.com/embed/IDENTIFICADOR-DEL-VIDEO
+             ================================================================ -->
+        <h2>Contenido incrustado</h2>
+        <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-76.215%2C4.070%2C-76.175%2C4.100&amp;layer=mapnik"
+            width="500"
+            height="300"
+            title="Mapa de Tuluá, Valle del Cauca">
+        </iframe>
+
+        <!--
+          ================================================================
+          ⚠ ERRORES COMUNES
+            - Olvidar controls: el video no se puede reproducir.
+            - Usar el enlace normal de YouTube (watch?v=...) en vez del de /embed/.
+            - Subir videos muy pesados al proyecto: mejor enlázalos desde una plataforma.
+
+          🔎 PARA PROFUNDIZAR
+            - MDN · Contenido de audio y video: https://developer.mozilla.org/es/docs/Learn/HTML/Multimedia_and_embedding/Video_and_audio_content
+            - W3Schools · Video: https://www.w3schools.com/html/html5_video.asp
+            - Investiga: subtítulos con <track> y archivos .vtt, el atributo poster,
+              y por qué conviene ofrecer varios formatos (mp4, webm).
+          ================================================================
+        -->
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!--
+      ================================================================
+      MÓDULO 2 · LISTAS
+      ================================================================
+      Al terminar, el estudiante puede:
+        - Elegir entre lista sin orden (ul) y lista ordenada (ol).
+        - Anidar una lista dentro de otra sin romper la estructura.
+
+      Piensa: ¿una receta de cocina es ul u ol?
+      (Ingredientes → ul, porque el orden no importa. Pasos → ol, porque sí importa.)
+      ================================================================
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 2 · Listas</title>
+
+    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+         No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
+         Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+
+</head>
+
+<body>
+
+    <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
+    <main>
+
+        <h1>Listas en HTML</h1>
+
+        <!-- ============ LISTA SIN ORDEN: <ul> (unordered list) ============
+             Se usa cuando el orden de los elementos NO importa.
+             Cada elemento va en un <li> (list item).
+             Dentro de <ul> solo puede haber <li>: nada de texto suelto ni <p>. -->
+        <h2>Tecnologías del Front-end</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <!-- ============ LISTA ORDENADA: <ol> (ordered list) ============
+             Se usa cuando el orden SÍ importa: pasos, rankings, instrucciones.
+             El navegador numera automáticamente. Si mueves un <li>, la numeración se ajusta sola. -->
+        <h2>Pasos para crear una página</h2>
+        <ol>
+            <li>Crear la carpeta del proyecto.</li>
+            <li>Crear el archivo index.html.</li>
+            <li>Escribir la estructura base.</li>
+            <li>Abrir el archivo en el navegador.</li>
+        </ol>
+
+        <!-- ============ LISTAS ANIDADAS ============
+             Una lista dentro de otra crea subniveles.
+             REGLA CLAVE: la sublista va DENTRO del <li> padre, antes de su </li>.
+
+             Correcto:                    Incorrecto:
+             <li>Front-end                <li>Front-end</li>
+                 <ul>...</ul>             <ul>...</ul>   ← queda fuera del <li>
+             </li>
+        -->
+        <h2>Áreas de desarrollo</h2>
+        <ul>
+            <li>
+                Front-end
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </li>
+            <li>
+                Back-end
+                <ul>
+                    <li>Node.js</li>
+                    <li>Java</li>
+                </ul>
+            </li>
+        </ul>
+
+        <!-- Se pueden mezclar: una lista ordenada con sublistas sin orden, y al revés. -->
+        <h2>Plan del semestre</h2>
+        <ol>
+            <li>
+                HTML
+                <ul>
+                    <li>Estructura</li>
+                    <li>Formularios</li>
+                </ul>
+            </li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+        <!--
+          ================================================================
+          ⚠ ERRORES COMUNES
+            - Poner la sublista fuera del <li> padre.
+            - Escribir texto o <p> directamente dentro de <ul> u <ol>.
+            - Numerar a mano ("1. HTML") dentro de un <ol>: el número se duplica.
+
+          🔎 PARA PROFUNDIZAR
+            - MDN · <ol>: https://developer.mozilla.org/es/docs/Web/HTML/Element/ol
+            - W3Schools · Listas: https://www.w3schools.com/html/html_lists.asp
+            - Investiga: los atributos start, reversed y type de <ol>, y las listas de
+              descripción <dl>, <dt>, <dd> (útiles para glosarios).
+          ================================================================
+        -->
+
+    </main>
+
+</body>
+</html>

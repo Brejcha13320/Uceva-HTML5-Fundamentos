@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de HTML · Mi portafolio académico</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+
+<body>
+
+    <header class="container">
+        <nav>
+            <ul>
+                <li><strong>Programación Web 1</strong></li>
+            </ul>
+            <ul>
+                <li><a href="#paginas">Páginas</a></li>
+                <li><a href="#rubrica">Rúbrica</a></li>
+                <li><a href="#entrega">Entrega</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section>
+                <h1>Taller de HTML: Mi portafolio académico</h1>
+                <p>Un mini sitio web de 4 páginas enlazadas, construido solo con HTML5.</p>
+            <p>
+                Construirás <strong>un solo proyecto</strong> en el que cada página
+                aplica uno o dos módulos de la guía. Al final tendrás un sitio navegable que podrás mejorar cuando
+                aprendamos CSS.
+            </p>
+            <table>
+                <thead>
+                    <tr><th scope="col">Página</th><th scope="col">Archivo</th><th scope="col">Módulos que aplica</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Inicio</td><td><code>index.html</code></td><td>1 · 2 · 3 · 6</td></tr>
+                    <tr><td>Mi horario</td><td><code>horario.html</code></td><td>4</td></tr>
+                    <tr><td>Inscripción</td><td><code>inscripcion.html</code></td><td>5</td></tr>
+                    <tr><td>Blog</td><td><code>blog.html</code></td><td>7 · 8</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Estructura de carpetas</h2>
+            <pre><code>apellido-nombre-taller-html/
+├── index.html
+├── horario.html
+├── inscripcion.html
+├── blog.html
+└── img/
+    └── (tus imágenes)</code></pre>
+            <p>Nombres en minúsculas, sin espacios ni tildes. Usa guiones: <code>mi-foto.jpg</code>.</p>
+        </section>
+
+        <section>
+            <h2>Requisitos generales (todas las páginas)</h2>
+            <ol>
+                <li>Estructura base completa: <code>&lt;!DOCTYPE html&gt;</code>, <code>lang="es"</code>, <code>meta charset</code>, <code>meta viewport</code>, <code>meta description</code>, un favicon y un <code>title</code> distinto en cada página.</li>
+                <li>La misma estructura en las 4 páginas: <code>header</code>, <code>nav</code>, <code>main</code> y <code>footer</code>.</li>
+                <li>Un <code>nav</code> con una lista <code>ul</code> de enlaces a las 4 páginas, usando <strong>rutas relativas</strong>.</li>
+                <li>Un solo <code>h1</code> por página y títulos en orden jerárquico.</li>
+                <li>Todas las imágenes con un <code>alt</code> descriptivo.</li>
+                <li>Código indentado y en minúsculas; nombres de <code>class</code> e <code>id</code> en minúsculas, con guiones y sin repetir ningún <code>id</code>.</li>
+                <li><strong>0 errores</strong> en el <a href="https://validator.w3.org/#validate_by_input">validador del W3C</a> en cada página.</li>
+                <li>Puedes enlazar Pico CSS con la misma línea <code>&lt;link&gt;</code> de los módulos para que el sitio se vea mejor, pero no escribas CSS propio todavía: el objetivo es que el HTML esté bien estructurado.</li>
+            </ol>
+        </section>
+
+        <section id="paginas">
+            <h2>Páginas</h2>
+
+            <article>
+                <header>
+                    <h3>1. Inicio · <code>index.html</code></h3>
+                    <p>Módulos 1, 2, 3 y 6: texto, listas, enlaces, imágenes, div, span, class e id.</p>
+                </header>
+                <ol>
+                    <li>Un <code>h1</code> con tu nombre y un párrafo de presentación.</li>
+                    <li>Una sección “Mi carrera” con al menos un texto en <code>strong</code> y otro en <code>em</code>.</li>
+                    <li>Una lista <code>ul</code> de tus pasatiempos.</li>
+                    <li>Una lista <code>ol</code> con tres metas académicas en orden de prioridad.</li>
+                    <li>Una lista anidada: dos áreas que te interesen (por ejemplo, Front-end y Bases de datos) con tres tecnologías cada una.</li>
+                    <li>Tu foto (o una imagen que te represente) dentro de <code>figure</code> con <code>figcaption</code>, guardada en la carpeta <code>img</code>.</li>
+                    <li>Dos enlaces externos de interés que abran en una pestaña nueva con <code>target="_blank"</code> y <code>rel="noopener noreferrer"</code>.</li>
+                    <li>Una sección “Mis cursos” con al menos tres <code>div class="tarjeta"</code>, cada una con el nombre del curso y su estado marcado con un <code>span</code> que tenga una clase (por ejemplo, <code>class="estado"</code>).</li>
+                    <li>Un índice al inicio de la página con enlaces internos que lleven, mediante <code>id</code>, a cada sección.</li>
+                </ol>
+            </article>
+
+            <article>
+                <header>
+                    <h3>2. Mi horario · <code>horario.html</code></h3>
+                    <p>Módulo 4: tablas.</p>
+                </header>
+                <ol>
+                    <li>Una tabla con tu horario de clases del semestre, con un <code>caption</code>.</li>
+                    <li>Columnas mínimas: Día, Hora, Materia y Salón.</li>
+                    <li>Usar <code>thead</code>, <code>tbody</code> y <code>tfoot</code>, con <code>th scope="col"</code> en los encabezados.</li>
+                    <li>Usar <code>rowspan</code> al menos una vez (por ejemplo, un día con varias clases).</li>
+                    <li>Usar <code>colspan</code> al menos una vez. En el <code>tfoot</code>, mostrar el total de materias.</li>
+                </ol>
+                <p><small>Puedes copiar el bloque &lt;style&gt; del módulo 4 para ver los bordes de las celdas; es la única excepción a la regla de no escribir CSS propio.</small></p>
+            </article>
+
+            <article>
+                <header>
+                    <h3>3. Inscripción · <code>inscripcion.html</code></h3>
+                    <p>Módulo 5: formularios.</p>
+                </header>
+                <p>Un formulario de inscripción a un evento o semillero de tu carrera, con <code>method="get"</code>, organizado en al menos dos <code>fieldset</code> con su <code>legend</code>:</p>
+                <ol>
+                    <li>Nombre completo, correo, contraseña y semestre, con el <code>type</code> adecuado para cada uno.</li>
+                    <li>Fecha de nacimiento con <code>type="date"</code>.</li>
+                    <li>Jornada con botones <code>radio</code> (mínimo 2 opciones).</li>
+                    <li>Temas de interés con <code>checkbox</code> (mínimo 3 opciones).</li>
+                    <li>Programa académico con <code>select</code> (mínimo 3 opciones).</li>
+                    <li>Foto con <code>type="file"</code> que solo acepte imágenes.</li>
+                    <li>Comentarios con <code>textarea</code>.</li>
+                    <li>Botones de enviar y limpiar.</li>
+                    <li>Cada campo con su <code>label</code> conectado y su <code>name</code>.</li>
+                    <li>Al menos 4 validaciones distintas: <code>required</code>, <code>minlength</code>, <code>min</code>/<code>max</code>, <code>pattern</code>…</li>
+                </ol>
+                <p><small>Comprueba: al pulsar Enviar, todos los datos deben aparecer en la URL (excepto el archivo, que solo envía su nombre).</small></p>
+            </article>
+
+            <article>
+                <header>
+                    <h3>4. Blog · <code>blog.html</code></h3>
+                    <p>Módulos 7 y 8: HTML semántico y multimedia.</p>
+                </header>
+                <p>Un blog sobre un tema de tecnología que te interese:</p>
+                <ol>
+                    <li>Una <code>section</code> de publicaciones con al menos <strong>dos</strong> <code>article</code>, cada uno con su <code>header</code>, título y fecha con <code>time</code>.</li>
+                    <li>Uno de los artículos debe incluir una imagen con <code>figure</code> y <code>figcaption</code>.</li>
+                    <li>El otro debe incluir un video de YouTube incrustado con <code>iframe</code> (con <code>title</code>).</li>
+                    <li>Una cita con <code>blockquote</code> y el autor con <code>cite</code>.</li>
+                    <li>Una <code>section</code> de preguntas frecuentes con al menos tres <code>details</code>/<code>summary</code>.</li>
+                    <li>Un <code>aside</code> con enlaces a recursos relacionados.</li>
+                </ol>
+            </article>
+
+            <article>
+                <header>
+                    <h3>Reto opcional (+0,3 sobre la nota, sin superar 5,0)</h3>
+                </header>
+                <p>Elige uno. Para resolverlo tendrás que investigar en los recursos de “Para profundizar” de los módulos:</p>
+                <ul>
+                    <li>Una página <code>glosario.html</code> con 8 términos de HTML usando una lista de descripción (<code>dl</code>, <code>dt</code>, <code>dd</code>).</li>
+                    <li>Agregar subtítulos a un video propio con <code>&lt;track&gt;</code> y un archivo <code>.vtt</code>.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="rubrica">
+            <h2>Rúbrica de evaluación</h2>
+            <div class="overflow-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Criterio</th>
+                            <th scope="col">Qué se revisa</th>
+                            <th scope="col">Valor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Estructura y validez</td>
+                            <td>Estructura base completa en todas las páginas; 0 errores en el validador del W3C.</td>
+                            <td>1,0</td>
+                        </tr>
+                        <tr>
+                            <td>Navegación y organización</td>
+                            <td>nav común en todas las páginas; rutas relativas correctas; carpetas y nombres de archivo según lo indicado; código indentado.</td>
+                            <td>0,6</td>
+                        </tr>
+                        <tr>
+                            <td>Página de inicio</td>
+                            <td>Jerarquía de títulos, énfasis, listas (incluida la anidada), figure con alt, enlaces externos, tarjetas con div y class, span e índice con id.</td>
+                            <td>0,8</td>
+                        </tr>
+                        <tr>
+                            <td>Horario</td>
+                            <td>caption, thead, tbody, tfoot, scope, colspan y rowspan bien aplicados; tabla sin celdas descuadradas.</td>
+                            <td>0,7</td>
+                        </tr>
+                        <tr>
+                            <td>Inscripción</td>
+                            <td>Todos los controles pedidos, label conectado, name en cada campo, fieldset/legend y validaciones funcionando.</td>
+                            <td>1,0</td>
+                        </tr>
+                        <tr>
+                            <td>Blog</td>
+                            <td>Uso correcto de section, article, aside, time, figure, blockquote, details/summary e iframe.</td>
+                            <td>0,9</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="2">Total</th>
+                            <td><strong>5,0</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <p>
+                <small>Cada criterio se califica como completo (100 %), parcial (50 %) o no cumple (0 %).
+                El contenido debe ser propio: el código copiado de otro compañero se califica con 0 en ambos trabajos.</small>
+            </p>
+        </section>
+
+        <section id="entrega">
+            <h2>Entrega</h2>
+            <ul>
+                <li>Comprime la carpeta como <code>apellido-nombre-taller-html.zip</code>.</li>
+                <li>Súbela a la plataforma del curso antes de la fecha indicada por el docente.</li>
+            </ul>
+            <h3>Antes de entregar, verifica</h3>
+            <ul>
+                <li>Abriste cada página desde la carpeta y todos los enlaces del nav funcionan.</li>
+                <li>Todas las imágenes cargan (prueba también desde otro computador o tras descomprimir el zip).</li>
+                <li>Pasaste las 4 páginas por el validador del W3C sin errores.</li>
+                <li>El formulario no deja enviar si falta un campo obligatorio.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="container">
+        <hr>
+        <p><small>Programación Web 1 · Taller de HTML · Unidad Central del Valle del Cauca</small></p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!--
+      ================================================================
+      MÓDULO 5 · FORMULARIOS
+      ================================================================
+      Al terminar, el estudiante puede:
+        - Explicar para qué sirven form, label, input y el atributo name.
+        - Elegir el control adecuado para cada dato (texto, correo, opción única, opciones múltiples…).
+        - Agregar validaciones nativas de HTML5 sin escribir JavaScript.
+
+      PRUEBA ESTO: llena el formulario y pulsa "Enviar".
+      Mira la barra de direcciones: verás ?nombre=...&correo=...
+      Así se ve lo que el formulario ENVÍA. Solo se envían los campos que tienen name.
+      ================================================================
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 5 · Formularios</title>
+
+    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+         No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
+         Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+
+</head>
+
+<body>
+
+    <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
+    <main>
+
+        <h1>Inscripción al semillero de desarrollo web</h1>
+
+        <!-- ================================================================
+             <form> agrupa los campos que se envían juntos.
+             - action: a dónde se envían los datos (un programa en el servidor).
+               Si se omite, se envían a esta misma página: útil para practicar.
+             - method="get": los datos viajan en la URL (visibles).
+               method="post": viajan ocultos; se usa para contraseñas y archivos.
+             ================================================================ -->
+        <form method="get">
+
+            <!-- <fieldset> agrupa campos relacionados; <legend> es su título. -->
+            <fieldset>
+                <legend>Datos personales</legend>
+
+                <!-- ============ label + input: la pareja básica ============
+                     - label for="x" se conecta con el input que tiene id="x".
+                       Así, al hacer clic en el texto, se activa el campo
+                       y los lectores de pantalla saben qué se pide.
+                     - name: el nombre con el que viaja el dato. ¡Sin name no se envía!
+                     - required: el campo es obligatorio. -->
+                <p>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Ana Gómez" required>
+                </p>
+
+                <!-- type="email" valida que haya un @ y en el celular muestra un teclado con @. -->
+                <p>
+                    <label for="correo">Correo institucional:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </p>
+
+                <!-- type="password" oculta lo que se escribe.
+                     minlength y maxlength limitan el número de caracteres. -->
+                <p>
+                    <label for="clave">Contraseña (6 a 12 caracteres):</label>
+                    <input type="password" id="clave" name="clave" minlength="6" maxlength="12" required>
+                </p>
+
+                <!-- type="number" solo acepta números; min y max definen el rango permitido. -->
+                <p>
+                    <label for="semestre">Semestre:</label>
+                    <input type="number" id="semestre" name="semestre" min="1" max="10">
+                </p>
+
+                <!-- type="date" muestra un calendario. -->
+                <p>
+                    <label for="nacimiento">Fecha de nacimiento:</label>
+                    <input type="date" id="nacimiento" name="nacimiento">
+                </p>
+
+                <!-- pattern valida con una expresión regular: aquí, exactamente 10 dígitos.
+                     title explica la regla cuando el dato no la cumple. -->
+                <p>
+                    <label for="celular">Celular:</label>
+                    <input type="tel" id="celular" name="celular" pattern="[0-9]{10}" title="10 dígitos, sin espacios">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferencias</legend>
+
+                <!-- ============ RADIO: elegir UNA opción ============
+                     Todas las opciones comparten el MISMO name: así el navegador sabe que son
+                     del mismo grupo y solo deja marcar una.
+                     value: lo que se envía si esa opción está marcada.
+                     Si el input va DENTRO del label, no hace falta for/id. -->
+                <p>Jornada:</p>
+                <label><input type="radio" name="jornada" value="diurna" required> Diurna</label>
+                <label><input type="radio" name="jornada" value="nocturna"> Nocturna</label>
+
+                <!-- ============ CHECKBOX: elegir VARIAS opciones ============
+                     checked deja una opción marcada por defecto. -->
+                <p>¿Qué temas te interesan?</p>
+                <label><input type="checkbox" name="temas" value="html" checked> HTML</label>
+                <label><input type="checkbox" name="temas" value="css"> CSS</label>
+                <label><input type="checkbox" name="temas" value="javascript"> JavaScript</label>
+
+                <!-- ============ SELECT: lista desplegable ============
+                     Ideal cuando hay muchas opciones y solo se elige una.
+                     La primera opción con value="" obliga a elegir si el select es required. -->
+                <p>
+                    <label for="programa">Programa académico:</label>
+                    <select id="programa" name="programa" required>
+                        <option value="">-- Selecciona --</option>
+                        <option value="sistemas">Ingeniería de Sistemas</option>
+                        <option value="electronica">Ingeniería Electrónica</option>
+                        <option value="industrial">Ingeniería Industrial</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Información adicional</legend>
+
+                <!-- type="file" permite adjuntar un archivo.
+                     accept limita los tipos permitidos (aquí, solo imágenes). -->
+                <p>
+                    <label for="foto">Foto de perfil:</label>
+                    <input type="file" id="foto" name="foto" accept="image/*">
+                </p>
+
+                <!-- <textarea>: texto de varias líneas. NO es vacío: tiene etiqueta de cierre.
+                     rows define cuántas líneas se ven. -->
+                <p>
+                    <label for="motivacion">¿Por qué quieres unirte?</label><br>
+                    <textarea id="motivacion" name="motivacion" rows="4" cols="40"></textarea>
+                </p>
+            </fieldset>
+
+            <!-- type="submit" envía el formulario. type="reset" borra todos los campos. -->
+            <p>
+                <button type="submit">Enviar inscripción</button>
+                <button type="reset">Limpiar</button>
+            </p>
+
+        </form>
+
+        <!--
+          ================================================================
+          ⚠ ERRORES COMUNES
+            - Olvidar name: el dato nunca se envía.
+            - Radio buttons con name distinto: deja marcar todos a la vez.
+            - label sin for (o con un for que no coincide con el id).
+            - Confiar solo en la validación de HTML: el servidor también debe validar,
+              porque cualquiera puede saltarse estas reglas desde el navegador.
+
+          🔎 PARA PROFUNDIZAR
+            - MDN · Formularios web: https://developer.mozilla.org/es/docs/Learn/Forms
+            - MDN · Tipos de <input>: https://developer.mozilla.org/es/docs/Web/HTML/Element/input
+            - W3Schools · Tipos de input: https://www.w3schools.com/html/html_form_input_types.asp
+            - Investiga: method="post" con enctype="multipart/form-data" (para enviar archivos),
+              <datalist>, los tipos color, range, url y time, y el atributo autocomplete.
+          ================================================================
+        -->
+
+    </main>
+
+</body>
+</html>

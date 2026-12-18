@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!--
+      ================================================================
+      MÓDULO 6 · CONTENEDORES GENÉRICOS: DIV, SPAN, CLASS E ID
+      ================================================================
+      Al terminar, el estudiante puede:
+        - Diferenciar un elemento de bloque (div) de uno en línea (span).
+        - Usar class para agrupar elementos y id para identificar uno solo.
+        - Decidir cuándo usar div/span y cuándo una etiqueta con significado.
+
+      Por qué importa: class e id son los "ganchos" que usarán CSS y JavaScript
+      para encontrar elementos. Este módulo es el puente hacia CSS.
+      ================================================================
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulo 6 · div, span, class e id</title>
+
+    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+         No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
+         Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+
+    <!-- ADELANTO DE CSS (no hay que aprenderlo todavía).
+         Cada regla "busca" elementos por su class (con punto .) o por su id (con #)
+         y les cambia la apariencia. Así se ve para qué sirven class e id.
+         Prueba: borra el class de un elemento y mira cómo pierde el estilo. -->
+    <style>
+        .demo-bloque  { outline: 2px dashed #6000af; }
+        .demo-linea   { outline: 2px dashed #0c57d3; }
+        .tarjeta      { border: 1px solid #c0c7d2; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+        .destacada    { border-color: #6000af; border-width: 3px; }
+        .estado-activo   { color: #1e8e3e; font-weight: bold; }
+        .estado-cerrado  { color: #d83729; font-weight: bold; }
+        #aviso-principal { background: #f1e8fa; padding: 1rem; border-radius: 8px; }
+    </style>
+</head>
+
+<body>
+
+    <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
+    <main>
+
+        <h1>div, span, class e id</h1>
+
+        <!-- ================================================================
+             1. BLOQUE Y EN LÍNEA
+             Todo elemento HTML se comporta de una de dos formas:
+             - BLOQUE: empieza en una línea nueva y ocupa todo el ancho disponible.
+               Ejemplos: h1-h6, p, ul, ol, table, form, section… y div.
+             - EN LÍNEA: ocupa solo el ancho de su contenido y fluye dentro del texto.
+               Ejemplos: a, strong, em, img… y span.
+             Las líneas punteadas (dibujadas con CSS) muestran el espacio que ocupa cada uno.
+             ================================================================ -->
+        <h2>1. Bloque y en línea</h2>
+
+        <div class="demo-bloque">Soy un div: ocupo todo el ancho aunque tenga poco texto.</div>
+
+        <p>
+            Este párrafo tiene un <span class="demo-linea">span</span> que solo ocupa su palabra
+            y sigue en la misma línea, igual que un <strong class="demo-linea">strong</strong>
+            o un <a href="#tarjetas" class="demo-linea">enlace</a>.
+        </p>
+
+        <!-- ================================================================
+             2. <div> y <span>: CONTENEDORES SIN SIGNIFICADO
+             - <div> (division): agrupa elementos de BLOQUE para darles estilo
+               o acomodarlos juntos. No dice QUÉ es el contenido.
+             - <span>: marca un fragmento de texto EN LÍNEA para darle estilo.
+               Tampoco tiene significado.
+             Por sí solos no cambian nada visible: cobran sentido con class, id y CSS.
+             ================================================================ -->
+
+        <!-- ================================================================
+             3. ATRIBUTO class: AGRUPAR ELEMENTOS
+             - Se puede REPETIR: muchos elementos pueden tener la misma clase.
+             - Un elemento puede tener VARIAS clases, separadas por espacio:
+               class="tarjeta destacada" = dos clases: "tarjeta" y "destacada".
+             - Nombra por lo que ES, no por cómo se ve:
+               bien: class="tarjeta", class="precio"    mal: class="rojo", class="grande"
+               (si mañana el diseño cambia a azul, "rojo" ya no tendría sentido).
+             ================================================================ -->
+        <h2 id="tarjetas">2. Agrupar con div y class</h2>
+
+        <p>Las tres tarjetas comparten la clase <code>tarjeta</code>; la segunda además tiene <code>destacada</code>.</p>
+
+        <div class="tarjeta">
+            <h3>Programación Web 1</h3>
+            <p>Estado: <span class="estado-activo">Inscripciones abiertas</span></p>
+        </div>
+
+        <div class="tarjeta destacada">
+            <h3>Bases de Datos</h3>
+            <p>Estado: <span class="estado-activo">Inscripciones abiertas</span></p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Estructuras de Datos</h3>
+            <p>Estado: <span class="estado-cerrado">Cupos agotados</span></p>
+        </div>
+
+        <!-- ================================================================
+             4. ATRIBUTO id: IDENTIFICAR UN SOLO ELEMENTO
+             - Debe ser ÚNICO en la página: dos elementos no pueden tener el mismo id.
+             - Sin espacios. Usa minúsculas y guiones: id="aviso-principal".
+             - Ya lo usaste antes:
+               · en enlaces internos: <a href="#tarjetas"> lleva al elemento con id="tarjetas".
+               · en formularios: <label for="correo"> se conecta con <input id="correo">.
+             - Más adelante, JavaScript lo usará para encontrar un elemento exacto.
+             ================================================================ -->
+        <h2>3. Identificar con id</h2>
+
+        <div id="aviso-principal">
+            <p><strong>Aviso:</strong> el taller de HTML se entrega la próxima semana.</p>
+        </div>
+
+        <p><a href="#tarjetas">Volver a las tarjetas</a> (este enlace usa el id de la sección 2).</p>
+
+        <!-- ================================================================
+             5. class O id: ¿CUÁL USO?
+             ================================================================ -->
+        <h2>4. ¿class o id?</h2>
+        <table>
+            <thead>
+                <tr>
+                    <td></td>
+                    <th scope="col">class</th>
+                    <th scope="col">id</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">¿Se repite?</th>
+                    <td>Sí, en muchos elementos</td>
+                    <td>No, es único en la página</td>
+                </tr>
+                <tr>
+                    <th scope="row">¿Varios por elemento?</th>
+                    <td>Sí, separados por espacio</td>
+                    <td>No, solo uno</td>
+                </tr>
+                <tr>
+                    <th scope="row">En CSS se escribe</th>
+                    <td><code>.tarjeta</code></td>
+                    <td><code>#aviso-principal</code></td>
+                </tr>
+                <tr>
+                    <th scope="row">Se usa para</th>
+                    <td>Dar el mismo estilo a un grupo</td>
+                    <td>Anclas, formularios y JavaScript</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- ================================================================
+             6. ¿div O ETIQUETA SEMÁNTICA?
+             Regla de decisión: primero pregunta "¿existe una etiqueta que diga qué es esto?"
+               - ¿Es el menú? → <nav>       - ¿Es un párrafo? → <p>
+               - ¿Es una noticia? → <article> - ¿Es una lista? → <ul>
+             Solo si la respuesta es NO, usa <div> (bloque) o <span> (en línea).
+             Ejemplo de uso correcto de div: agrupar tarjetas para darles el mismo estilo.
+             Ejemplo incorrecto: <div class="menu"> cuando existe <nav>.
+             En el módulo 7 veremos todas las etiquetas semánticas.
+             ================================================================ -->
+        <h2>5. ¿div o una etiqueta con significado?</h2>
+        <ol>
+            <li>Pregúntate: ¿existe una etiqueta que diga qué es este contenido?</li>
+            <li>Si existe (<code>nav</code>, <code>p</code>, <code>ul</code>, <code>article</code>…), úsala.</li>
+            <li>Si no existe y solo necesitas agrupar o dar estilo, usa <code>div</code> o <code>span</code>.</li>
+        </ol>
+
+        <!--
+          ================================================================
+          ⚠ ERRORES COMUNES
+            - Repetir un id en la misma página (el validador lo marca como error).
+            - Escribir class="tarjeta, destacada" con coma: las clases se separan solo con espacio.
+            - Poner espacios dentro de un nombre: class="mi tarjeta" crea DOS clases, "mi" y "tarjeta".
+            - Nombrar por apariencia (class="azul") en vez de por función (class="enlace-principal").
+            - "Divitis": usar div para todo cuando existe una etiqueta con significado.
+            - Meter un div dentro de un <p> o de un <span>: estos solo admiten contenido en línea.
+
+          🔎 PARA PROFUNDIZAR
+            - MDN · <div>: https://developer.mozilla.org/es/docs/Web/HTML/Element/div
+            - MDN · <span>: https://developer.mozilla.org/es/docs/Web/HTML/Element/span
+            - MDN · Atributo class: https://developer.mozilla.org/es/docs/Web/HTML/Global_attributes/class
+            - MDN · Atributo id: https://developer.mozilla.org/es/docs/Web/HTML/Global_attributes/id
+            - W3Schools · Clases: https://www.w3schools.com/html/html_classes.asp
+            - W3Schools · Bloque y en línea: https://www.w3schools.com/html/html_blocks.asp
+            - Investiga: los atributos data-* (data-precio="100") y los atributos globales
+              (title, hidden, lang) que sirven en cualquier etiqueta.
+          ================================================================
+        -->
+
+    </main>
+
+</body>
+</html>

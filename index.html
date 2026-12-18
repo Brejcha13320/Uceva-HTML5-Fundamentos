@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía práctica de HTML · Programación Web 1</title>
+    <!-- Pico CSS solo da formato de lectura a esta página índice.
+         Los módulos se trabajan sin CSS para ver el HTML puro. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+
+<body>
+
+    <header class="container">
+            <h1>Guía práctica de HTML</h1>
+            <p>Programación Web 1 · Facultad de Ingenierías · UCEVA</p>
+    </header>
+
+    <main class="container">
+
+        <section>
+            <h2>Cómo usar esta guía</h2>
+            <p>
+                Cada módulo es un archivo HTML comentado. Ábrelo en VS Code para leer el código y en el navegador
+                para ver el resultado. Lee los comentarios: explican <strong>por qué</strong> se escribe cada cosa,
+                no solo qué escribir. Recorre los módulos en orden: cada uno se apoya en los anteriores.
+            </p>
+            <p>Cada módulo termina con dos apartados dentro del código:</p>
+            <ul>
+                <li><strong>⚠ Errores comunes:</strong> lo que más falla al empezar.</li>
+                <li><strong>🔎 Para profundizar:</strong> recursos y temas para investigar por tu cuenta.</li>
+            </ul>
+            <p>
+                <small>Todas las páginas usan <a href="https://picocss.com/">Pico CSS</a> para verse mejor. Es solo apariencia:
+                el HTML funciona igual sin él.</small>
+            </p>
+        </section>
+
+        <section>
+            <h2>Antes de empezar</h2>
+            <ol>
+                <li>Instala <a href="https://code.visualstudio.com/">Visual Studio Code</a> y su extensión <strong>Live Server</strong>.</li>
+                <li>Abre esta carpeta en VS Code con <em>Archivo → Abrir carpeta</em>.</li>
+                <li>Abre cualquier módulo con clic derecho → <em>Open with Live Server</em>.</li>
+                <li>Pon VS Code y el navegador lado a lado: cada vez que guardes (Ctrl + S), el navegador se actualiza solo.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Módulos</h2>
+            <div class="overflow-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">Tema</th>
+                            <th scope="col">Lo esencial</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><a href="Modules/01-estructura-y-texto.html">Estructura base y texto</a></td>
+                            <td>Esqueleto HTML5, h1-h6, p, strong, em, br, hr</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><a href="Modules/02-listas.html">Listas</a></td>
+                            <td>ul, ol, li y listas anidadas</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><a href="Modules/03-enlaces-e-imagenes.html">Enlaces e imágenes</a></td>
+                            <td>Rutas relativas y absolutas, anclas, img, alt, figure</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><a href="Modules/04-tablas.html">Tablas</a></td>
+                            <td>caption, thead, tbody, tfoot, colspan, rowspan</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><a href="Modules/05-formularios.html">Formularios</a></td>
+                            <td>label, name, tipos de input, radio, checkbox, select, validación</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><a href="Modules/06-div-span-class-id.html">div, span, class e id</a></td>
+                            <td>Bloque y en línea, contenedores genéricos, class e id como puente a CSS</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td><a href="Modules/07-html-semantico.html">HTML semántico</a></td>
+                            <td>header, nav, main, section, article, aside, footer, details</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td><a href="Modules/08-multimedia.html">Multimedia</a></td>
+                            <td>video, audio, iframe</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Taller</h2>
+            <p>
+                Cuando termines los módulos, desarrolla el <a href="Tasks/taller-html.html">Taller de HTML: Mi portafolio académico</a>.
+                Allí encontrarás los requisitos, la forma de entrega y la rúbrica de evaluación.
+            </p>
+        </section>
+
+        <section>
+            <h2>Recursos para seguir aprendiendo</h2>
+            <ul>
+                <li><a href="https://developer.mozilla.org/es/docs/Web/HTML">MDN Web Docs</a>: la referencia técnica más completa.</li>
+                <li><a href="https://www.w3schools.com/html/">W3Schools</a>: tutoriales con ejemplos para probar en línea.</li>
+                <li><a href="https://htmlreference.io/">HTML Reference</a>: guía visual de etiquetas y atributos.</li>
+                <li><a href="https://validator.w3.org/">Validador del W3C</a>: revisa que tu código no tenga errores.</li>
+                <li><a href="https://codepen.io/">CodePen</a>: practica sin instalar nada.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="container">
+        <p><small>Programación Web 1 · Unidad Central del Valle del Cauca</small></p>
+    </footer>
+
+</body>
+
+</html>

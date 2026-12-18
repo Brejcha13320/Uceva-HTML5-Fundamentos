@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!--
+      ================================================================
+      MÓDULO 7 · HTML SEMÁNTICO (página completa)
+      ================================================================
+      Al terminar, el estudiante puede:
+        - Organizar una página completa en regiones con significado.
+        - Diferenciar section (agrupa un tema) de article (contenido independiente).
+        - Usar figure, blockquote y details/summary dentro de una página real.
+
+      Este módulo INTEGRA lo visto: títulos, párrafos, listas, enlaces e imágenes.
+
+      Como viste en el módulo 6, div no dice qué es el contenido:
+
+      ANTES (todo con div, sin significado)      AHORA (semántico)
+        <div class="cabecera">                     <header>
+        <div class="menu">                         <nav>
+        <div class="contenido">                    <main>
+        <div class="pie">                          <footer>
+      Visualmente se ven igual, pero el navegador, los buscadores y los
+      lectores de pantalla entienden la segunda versión.
+
+      Plano de esta página:
+        ┌──────────────── header ────────────────┐
+        │  h1 · nav                              │
+        ├───────────────── main ─────────────────┤
+        │  section > article(s)                  │
+        │  section (preguntas)                   │
+        │  aside (recursos)                      │
+        ├──────────────── footer ────────────────┤
+      ================================================================
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Programación Web 1</title>
+
+    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+         No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
+         Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+
+</head>
+
+<body>
+
+    <!-- <header>: encabezado del sitio. Logo, nombre, eslogan. -->
+    <header>
+        <h1>Blog de Programación Web 1</h1>
+        <p>Notas de clase de la Facultad de Ingenierías.</p>
+
+        <!-- <nav>: el menú principal. Es común ubicarlo dentro del header. Los enlaces van en una lista <ul>:
+             así el lector de pantalla anuncia "lista de 3 elementos". -->
+        <nav>
+            <ul>
+                <li><a href="#noticias">Noticias</a></li>
+                <li><a href="#preguntas">Preguntas frecuentes</a></li>
+                <li><a href="05-formularios.html">Inscripción</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- <main>: el contenido principal y ÚNICO de esta página.
+         Solo puede haber un <main> visible por página. No incluye header, nav ni footer. -->
+    <main>
+
+        <!-- <section>: agrupa contenido de un mismo tema. Debería tener su propio título. -->
+        <section id="noticias">
+            <h2>Noticias</h2>
+
+            <!-- <article>: contenido que tiene sentido POR SÍ SOLO.
+                 Prueba: ¿podría publicarse en otro sitio y seguir entendiéndose? → article.
+                 Un article puede tener su propio header. -->
+            <article>
+                <header>
+                    <h3>Iniciamos la unidad de HTML</h3>
+                    <!-- <time> marca una fecha; datetime la escribe en formato que entienden las máquinas. -->
+                    <p>Publicado el <time datetime="2026-02-02">2 de febrero de 2026</time></p>
+                </header>
+                <p>
+                    Esta semana construimos nuestras primeras páginas con <strong>HTML5</strong>.
+                </p>
+
+                <!-- <figure> + <figcaption>: imagen con su descripción visible. -->
+                <figure>
+                    <img src="img/html5.png" alt="Logotipo con el texto HTML5" width="300" height="200">
+                    <figcaption>HTML5 es el estándar actual de la web.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <header>
+                    <h3>Una frase para el semestre</h3>
+                </header>
+                <!-- <blockquote>: cita extensa de otra fuente.
+                     cite (atributo) guarda la URL de la fuente; <cite> (etiqueta) muestra el autor u obra. -->
+                <blockquote cite="https://www.w3.org/WAI/">
+                    <p>El poder de la Web está en su universalidad.</p>
+                </blockquote>
+                <p>— <cite>Tim Berners-Lee</cite>, creador de la Web.</p>
+            </article>
+        </section>
+
+        <section id="preguntas">
+            <h2>Preguntas frecuentes</h2>
+
+            <!-- <details> + <summary>: contenido desplegable SIN JavaScript.
+                 <summary> es lo que se ve siempre; el resto aparece al hacer clic.
+                 Útil para preguntas frecuentes. -->
+            <details>
+                <summary>¿Necesito instalar algo para escribir HTML?</summary>
+                <p>Solo un editor de texto (recomendamos VS Code) y un navegador.</p>
+            </details>
+
+            <details>
+                <summary>¿Cómo sé si mi código está bien escrito?</summary>
+                <p>
+                    Usa el <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">validador del W3C</a>.
+                </p>
+            </details>
+        </section>
+
+        <!-- <aside>: contenido relacionado pero SECUNDARIO. Si lo quitas, la página se sigue entendiendo.
+             Ejemplos: enlaces relacionados, publicidad, biografía del autor.
+             Puede ir dentro de main (relacionado con este contenido) o fuera (relacionado con todo el sitio). -->
+        <aside>
+            <h2>Recursos recomendados</h2>
+            <ul>
+                <li><a href="https://developer.mozilla.org/es/">MDN Web Docs</a></li>
+                <li><a href="https://www.w3schools.com/html/">W3Schools</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- <footer>: pie de página. Derechos, contacto, redes. -->
+    <footer>
+        <p><small>&copy; 2026 Programación Web 1 · Unidad Central del Valle del Cauca</small></p>
+    </footer>
+
+    <!--
+      ================================================================
+      ⚠ ERRORES COMUNES
+        - Usar section como si fuera un div, sin título.
+        - Poner más de un main.
+        - Poner el nav o el footer dentro del main.
+        - Usar etiquetas semánticas "porque sí": si no hay un significado claro, usa div.
+
+      🔎 PARA PROFUNDIZAR
+        - MDN · Estructura de documentos: https://developer.mozilla.org/es/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure
+        - W3Schools · Elementos semánticos: https://www.w3schools.com/html/html5_semantic_elements.asp
+        - Investiga: los roles ARIA (landmarks), <address>, <dialog>, y cómo los lectores
+          de pantalla navegan por regiones.
+      ================================================================
+    -->
+
+</body>
+</html>
