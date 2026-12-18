@@ -57,7 +57,7 @@ Un buen ejercicio de repaso: cambia algo en el código de un módulo, guarda y o
 
 ## Taller
 
-En [`Tasks/taller-html.html`](Tasks/taller-html.html) está el taller **Mi portafolio académico**: un mini sitio de 4 páginas enlazadas.
+En [`Tasks/taller.html`](Tasks/taller.html) está el taller **Mi portafolio académico**: un mini sitio de 4 páginas enlazadas.
 
 | Página | Archivo | Módulos que aplica |
 |--------|---------|--------------------|
