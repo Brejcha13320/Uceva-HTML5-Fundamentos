@@ -1,10 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+    <head>
+        <meta charset="UTF-8" />
 
-<head>
-    <meta charset="UTF-8">
-
-    <!--
+        <!--
       ================================================================
       MÓDULO 3 · ENLACES E IMÁGENES
       ================================================================
@@ -18,71 +17,78 @@
       ================================================================
     -->
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Módulo 3 · Enlaces e imágenes</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Módulo 3 · Enlaces e imágenes</title>
 
-    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+        <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
          No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
          Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
+        />
+    </head>
 
-</head>
-
-<body>
-
-    <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
-    <main>
-
-        <!-- id="inicio" le da un nombre único a este elemento.
+    <body>
+        <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
+        <main>
+            <!-- id="inicio" le da un nombre único a este elemento.
              Lo usaremos al final para un enlace "Volver arriba". -->
-        <h1 id="inicio">Enlaces e imágenes</h1>
+            <h1 id="inicio">Enlaces e imágenes</h1>
 
-        <!-- Índice de la página: enlaces a secciones de esta misma página.
+            <!-- Índice de la página: enlaces a secciones de esta misma página.
              href="#id" lleva al elemento que tenga ese id. -->
-        <ul>
-            <li><a href="#enlaces">Ir a Enlaces</a></li>
-            <li><a href="#imagenes">Ir a Imágenes</a></li>
-        </ul>
+            <ul>
+                <li><a href="#enlaces">Ir a Enlaces</a></li>
+                <li><a href="#imagenes">Ir a Imágenes</a></li>
+            </ul>
 
-        <!-- ================================================================
+            <!-- ================================================================
              ENLACES: <a href="destino">texto que se puede pulsar</a>
              href (hypertext reference) indica a dónde lleva el enlace.
              El texto debe decir a dónde va: evita "clic aquí".
              ================================================================ -->
-        <h2 id="enlaces">Enlaces</h2>
+            <h2 id="enlaces">Enlaces</h2>
 
-        <h3>1. Enlace externo (ruta absoluta)</h3>
-        <!-- Ruta ABSOLUTA: dirección completa, empieza con https://
+            <h3>1. Enlace externo (ruta absoluta)</h3>
+            <!-- Ruta ABSOLUTA: dirección completa, empieza con https://
              Se usa para enlazar sitios de otras personas. -->
-        <p>
-            Consulta el sitio de la <a href="https://www.uceva.edu.co">Unidad Central del Valle del Cauca</a>.
-        </p>
+            <p>
+                Consulta el sitio de la
+                <a href="https://www.uceva.edu.co"
+                    >Unidad Central del Valle del Cauca</a
+                >.
+            </p>
 
-        <h3>2. Abrir en una pestaña nueva</h3>
-        <!-- target="_blank" abre una pestaña nueva.
+            <h3>2. Abrir en una pestaña nueva</h3>
+            <!-- target="_blank" abre una pestaña nueva.
              rel="noopener noreferrer" es una medida de seguridad: impide que la página
              nueva controle la nuestra. Úsalos siempre juntos.
              Úsalo con moderación: abrir pestañas sin avisar puede molestar al usuario. -->
-        <p>
-            <a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener noreferrer">MDN Web Docs (abre en una pestaña nueva)</a>
-        </p>
+            <p>
+                <a
+                    href="https://developer.mozilla.org/es/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >MDN Web Docs (abre en una pestaña nueva)</a
+                >
+            </p>
 
-        <h3>3. Enlace a otra página del proyecto (ruta relativa)</h3>
-        <!-- Ruta RELATIVA: se escribe desde la carpeta donde está ESTE archivo.
+            <h3>3. Enlace a otra página del proyecto (ruta relativa)</h3>
+            <!-- Ruta RELATIVA: se escribe desde la carpeta donde está ESTE archivo.
              02-listas.html está en la misma carpeta, así que basta con su nombre.
              Si estuviera en una carpeta superior se escribiría ../02-listas.html -->
-        <p>
-            Repasa el <a href="02-listas.html">módulo de listas</a>.
-        </p>
+            <p>Repasa el <a href="02-listas.html">módulo de listas</a>.</p>
 
-        <h3>4. Enlaces especiales</h3>
-        <!-- mailto: abre el programa de correo. tel: marca un número desde el celular. -->
-        <p>
-            Escríbele al <a href="mailto:docente@ejemplo.edu.co">docente</a>
-            o llama al <a href="tel:+576020000000">conmutador</a>.
-        </p>
+            <h3>4. Enlaces especiales</h3>
+            <!-- mailto: abre el programa de correo. tel: marca un número desde el celular. -->
+            <p>
+                Escríbele al
+                <a href="mailto:docente@ejemplo.edu.co">docente</a> o llama al
+                <a href="tel:+576020000000">conmutador</a>.
+            </p>
 
-        <!-- ================================================================
+            <!-- ================================================================
              IMÁGENES: <img src="ruta" alt="descripción">
              - Es un elemento VACÍO: no tiene etiqueta de cierre.
              - src: la ruta del archivo (relativa o absoluta).
@@ -91,36 +97,56 @@
              - width y height: tamaño en píxeles. Indicarlos evita que la página
                "salte" mientras carga. Si das solo uno, se mantiene la proporción.
              ================================================================ -->
-        <h2 id="imagenes">Imágenes</h2>
+            <h2 id="imagenes">Imágenes</h2>
 
-        <h3>1. Imagen local</h3>
-        <!-- img/html5.png = entra a la carpeta img y busca html5.png -->
-        <img src="img/html5.png" alt="Logotipo con el texto HTML5 sobre fondo morado" width="300" height="200">
+            <h3>1. Imagen local</h3>
+            <!-- img/html5.png = entra a la carpeta img y busca html5.png -->
+            <img
+                src="img/html5.png"
+                alt="Logotipo con el texto HTML5 sobre fondo morado"
+                width="300"
+                height="200"
+            />
 
-        <h3>2. Imagen que no carga</h3>
-        <!-- Esta ruta tiene un error a propósito: así se ve el texto alt.
+            <h3>2. Imagen que no carga</h3>
+            <!-- Esta ruta tiene un error a propósito: así se ve el texto alt.
              ¿Puedes encontrar el error? (la carpeta se llama img, no imagenes) -->
-        <img src="imagenes/html5.png" alt="Este texto aparece porque la imagen no se encontró">
+            <img
+                src="imagenes/html5.png"
+                alt="Este texto aparece porque la imagen no se encontró"
+            />
 
-        <h3>3. Imagen con descripción visible: figure y figcaption</h3>
-        <!-- <figure> agrupa una imagen (o gráfico, código, diagrama) con su descripción.
+            <h3>3. Imagen con descripción visible: figure y figcaption</h3>
+            <!-- <figure> agrupa una imagen (o gráfico, código, diagrama) con su descripción.
              <figcaption> es el pie de foto: texto VISIBLE para todos.
              alt y figcaption cumplen funciones distintas: alt reemplaza a la imagen,
              figcaption la complementa. -->
-        <figure>
-            <img src="img/estudiante.jpg" alt="Espacio para la fotografía del estudiante" width="300" height="200">
-            <figcaption>Figura 1. Aquí irá tu foto en el taller.</figcaption>
-        </figure>
+            <figure>
+                <img
+                    src="img/estudiante.jpg"
+                    alt="Espacio para la fotografía del estudiante"
+                    width="300"
+                    height="200"
+                />
+                <figcaption>
+                    Figura 1. Aquí irá tu foto en el taller.
+                </figcaption>
+            </figure>
 
-        <h3>4. Imagen como enlace</h3>
-        <!-- Si pones un <img> dentro de un <a>, toda la imagen se puede pulsar. -->
-        <a href="02-listas.html">
-            <img src="img/html5.png" alt="Ir al módulo de listas" width="150" height="100">
-        </a>
+            <h3>4. Imagen como enlace</h3>
+            <!-- Si pones un <img> dentro de un <a>, toda la imagen se puede pulsar. -->
+            <a href="02-listas.html">
+                <img
+                    src="img/html5.png"
+                    alt="Ir al módulo de listas"
+                    width="150"
+                    height="100"
+                />
+            </a>
 
-        <p><a href="#inicio">Volver arriba</a></p>
+            <p><a href="#inicio">Volver arriba</a></p>
 
-        <!--
+            <!--
           ================================================================
           ⚠ ERRORES COMUNES
             - Imagen que no carga: la ruta tiene mayúsculas, espacios o la carpeta equivocada.
@@ -135,9 +161,6 @@
             - Investiga: los formatos de imagen para la web (JPG, PNG, SVG, WebP) y cuándo
               usar cada uno; el atributo loading="lazy"; la etiqueta <picture>.
           ================================================================
-        -->
-
-    </main>
-
-</body>
+        --></main>
+    </body>
 </html>

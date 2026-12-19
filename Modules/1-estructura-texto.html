@@ -1,18 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <!-- 1. DOCTYPE: le dice al navegador que este documento es HTML5.
         Siempre va en la primera línea del archivo. -->
 
 <!-- 2. <html> es la raíz: contiene TODO el documento.
         lang="es" indica el idioma (ayuda a lectores de pantalla y buscadores). -->
 <html lang="es">
-
-<!-- 3. <head>: información PARA EL NAVEGADOR. Nada de esto se ve en la página. -->
-<head>
-    <!-- UTF-8 permite mostrar tildes, ñ y símbolos sin errores.
+    <!-- 3. <head>: información PARA EL NAVEGADOR. Nada de esto se ve en la página. -->
+    <head>
+        <!-- UTF-8 permite mostrar tildes, ñ y símbolos sin errores.
          Debe ir al inicio del head: el navegador la busca en las primeras líneas del archivo. -->
-    <meta charset="UTF-8">
+        <meta charset="UTF-8" />
 
-    <!--
+        <!--
       ================================================================
       MÓDULO 1 · ESTRUCTURA BASE Y TEXTO
       ================================================================
@@ -26,33 +25,36 @@
       ================================================================
     -->
 
-    <!-- Hace que la página se adapte al ancho de celulares y tablets. -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Hace que la página se adapte al ancho de celulares y tablets. -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Texto que aparece en la pestaña del navegador y en los favoritos. -->
-    <title>Módulo 1 · Estructura y texto</title>
+        <!-- Texto que aparece en la pestaña del navegador y en los favoritos. -->
+        <title>Módulo 1 · Estructura y texto</title>
 
-    <!-- Descripción de la página: la muestran los buscadores (Google) debajo del título
+        <!-- Descripción de la página: la muestran los buscadores (Google) debajo del título
          en los resultados. Una o dos frases que resuman el contenido. -->
-    <meta name="description" content="Estructura base de un documento HTML5 y etiquetas para organizar texto.">
+        <meta
+            name="description"
+            content="Estructura base de un documento HTML5 y etiquetas para organizar texto."
+        />
 
-    <!-- Favicon: el ícono pequeño que aparece en la pestaña junto al título. -->
-    <link rel="icon" href="img/html5.png">
+        <!-- Favicon: el ícono pequeño que aparece en la pestaña junto al título. -->
+        <link rel="icon" href="img/html5.png" />
 
-    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+        <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
          No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
          Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
+        />
+    </head>
 
-</head>
-
-<!-- 4. <body>: todo el contenido VISIBLE de la página. -->
-<body>
-
-    <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
-    <main>
-
-        <!-- ============ TÍTULOS ============
+    <!-- 4. <body>: todo el contenido VISIBLE de la página. -->
+    <body>
+        <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
+        <main>
+            <!-- ============ TÍTULOS ============
              h1 a h6 crean una JERARQUÍA, como el índice de un libro.
              Reglas:
                - Un solo h1 por página (el tema principal).
@@ -60,65 +62,66 @@
                - Se eligen por importancia, NO por tamaño de letra.
                  El tamaño se controla luego con CSS. -->
 
-        <h1>Programación Web 1</h1>
+            <h1>Programación Web 1</h1>
 
-        <h2>Unidad 1: HTML</h2>
+            <h2>Unidad 1: HTML</h2>
 
-        <h3>¿Qué es HTML?</h3>
+            <h3>¿Qué es HTML?</h3>
 
-        <!-- ============ PÁRRAFOS ============
+            <!-- ============ PÁRRAFOS ============
              Todo bloque de texto va dentro de <p>.
              El navegador ignora los saltos de línea y espacios extra del código:
              aunque escribas el texto en varias líneas, se muestra en una sola. -->
-        <p>
-            HTML es el lenguaje que define la estructura y el contenido
-            de las páginas web.
-            Este texto está en varias líneas del código, pero el navegador
-            lo muestra como un solo párrafo.
-        </p>
+            <p>
+                HTML es el lenguaje que define la estructura y el contenido de
+                las páginas web. Este texto está en varias líneas del código,
+                pero el navegador lo muestra como un solo párrafo.
+            </p>
 
-        <h3>Énfasis con significado</h3>
+            <h3>Énfasis con significado</h3>
 
-        <!-- <strong>: contenido IMPORTANTE (se ve en negrita).
+            <!-- <strong>: contenido IMPORTANTE (se ve en negrita).
              <em>: énfasis al leer, cambia el sentido de la frase (se ve en cursiva).
              Ambos van DENTRO de un párrafo, nunca sueltos en el body. -->
-        <p>
-            Antes de entregar, <strong>valida tu código en el validador del W3C</strong>.
-            Recuerda que HTML <em>no</em> es un lenguaje de programación.
-        </p>
+            <p>
+                Antes de entregar,
+                <strong>valida tu código en el validador del W3C</strong>.
+                Recuerda que HTML <em>no</em> es un lenguaje de programación.
+            </p>
 
-        <!-- <mark>: texto resaltado por relevancia (como un resaltador).
+            <!-- <mark>: texto resaltado por relevancia (como un resaltador).
              <small>: notas al margen o letra pequeña (derechos, aclaraciones). -->
-        <p>
-            En la búsqueda “etiquetas”, el término <mark>semántica</mark> aparece en tres páginas.
-        </p>
-        <p>
-            <small>Este material es de uso académico.</small>
-        </p>
+            <p>
+                En la búsqueda “etiquetas”, el término
+                <mark>semántica</mark> aparece en tres páginas.
+            </p>
+            <p>
+                <small>Este material es de uso académico.</small>
+            </p>
 
-        <h3>Saltos de línea y separadores</h3>
+            <h3>Saltos de línea y separadores</h3>
 
-        <!-- <br> es un salto de línea DENTRO de un mismo texto (una dirección, un poema).
+            <!-- <br> es un salto de línea DENTRO de un mismo texto (una dirección, un poema).
              NO se usa para separar bloques ni para dejar espacio: eso es trabajo de CSS.
              Es un elemento VACÍO: no tiene etiqueta de cierre. -->
-        <p>
-            Unidad Central del Valle del Cauca<br>
-            Facultad de Ingenierías<br>
-            Tuluá, Valle del Cauca
-        </p>
+            <p>
+                Unidad Central del Valle del Cauca<br />
+                Facultad de Ingenierías<br />
+                Tuluá, Valle del Cauca
+            </p>
 
-        <!-- <hr> marca un cambio de tema. También es un elemento vacío. -->
-        <hr>
+            <!-- <hr> marca un cambio de tema. También es un elemento vacío. -->
+            <hr />
 
-        <h2>Unidad 2: CSS</h2>
-        <p>Lo veremos más adelante en el curso.</p>
+            <h2>Unidad 2: CSS</h2>
+            <p>Lo veremos más adelante en el curso.</p>
 
-        <!-- ============ CARACTERES ESPECIALES ============
+            <!-- ============ CARACTERES ESPECIALES ============
              Para mostrar < o > como texto (sin que el navegador crea que es una etiqueta)
              se usan entidades: &lt; = <    &gt; = >    &copy; = ©    &nbsp; = espacio fijo -->
-        <p>La etiqueta &lt;p&gt; crea un párrafo. &copy; 2026</p>
+            <p>La etiqueta &lt;p&gt; crea un párrafo. &copy; 2026</p>
 
-        <!--
+            <!--
           ================================================================
           ⚠ ERRORES COMUNES
             - Escribir texto suelto en el body sin <p>.
@@ -132,9 +135,6 @@
             - Investiga: <blockquote>, <q>, <abbr>, <code>, la lista completa de entidades HTML
           y las etiquetas meta para redes sociales (Open Graph).
           ================================================================
-        -->
-
-    </main>
-
-</body>
+        --></main>
+    </body>
 </html>

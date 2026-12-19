@@ -1,10 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+    <head>
+        <meta charset="UTF-8" />
 
-<head>
-    <meta charset="UTF-8">
-
-    <!--
+        <!--
       ================================================================
       MÓDULO 5 · FORMULARIOS
       ================================================================
@@ -19,140 +18,216 @@
       ================================================================
     -->
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Módulo 5 · Formularios</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Módulo 5 · Formularios</title>
 
-    <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
+        <!-- Pico CSS: hoja de estilos externa que solo mejora la apariencia.
          No es parte de lo que estamos aprendiendo: CSS se verá más adelante.
          Si la quitas, la página funciona igual, solo que con el estilo por defecto del navegador. -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css">
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.classless.min.css"
+        />
+    </head>
 
-</head>
+    <body>
+        <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
+        <main>
+            <h1>Inscripción al semillero de desarrollo web</h1>
 
-<body>
-
-    <!-- <main> agrupa el contenido principal (lo veremos a fondo en el módulo 7). -->
-    <main>
-
-        <h1>Inscripción al semillero de desarrollo web</h1>
-
-        <!-- ================================================================
+            <!-- ================================================================
              <form> agrupa los campos que se envían juntos.
              - action: a dónde se envían los datos (un programa en el servidor).
                Si se omite, se envían a esta misma página: útil para practicar.
              - method="get": los datos viajan en la URL (visibles).
                method="post": viajan ocultos; se usa para contraseñas y archivos.
              ================================================================ -->
-        <form method="get">
+            <form method="get">
+                <!-- <fieldset> agrupa campos relacionados; <legend> es su título. -->
+                <fieldset>
+                    <legend>Datos personales</legend>
 
-            <!-- <fieldset> agrupa campos relacionados; <legend> es su título. -->
-            <fieldset>
-                <legend>Datos personales</legend>
-
-                <!-- ============ label + input: la pareja básica ============
+                    <!-- ============ label + input: la pareja básica ============
                      - label for="x" se conecta con el input que tiene id="x".
                        Así, al hacer clic en el texto, se activa el campo
                        y los lectores de pantalla saben qué se pide.
                      - name: el nombre con el que viaja el dato. ¡Sin name no se envía!
                      - required: el campo es obligatorio. -->
-                <p>
-                    <label for="nombre">Nombre completo:</label>
-                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Ana Gómez" required>
-                </p>
+                    <p>
+                        <label for="nombre">Nombre completo:</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Ej: Ana Gómez"
+                            required
+                        />
+                    </p>
 
-                <!-- type="email" valida que haya un @ y en el celular muestra un teclado con @. -->
-                <p>
-                    <label for="correo">Correo institucional:</label>
-                    <input type="email" id="correo" name="correo" required>
-                </p>
+                    <!-- type="email" valida que haya un @ y en el celular muestra un teclado con @. -->
+                    <p>
+                        <label for="correo">Correo institucional:</label>
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            required
+                        />
+                    </p>
 
-                <!-- type="password" oculta lo que se escribe.
+                    <!-- type="password" oculta lo que se escribe.
                      minlength y maxlength limitan el número de caracteres. -->
-                <p>
-                    <label for="clave">Contraseña (6 a 12 caracteres):</label>
-                    <input type="password" id="clave" name="clave" minlength="6" maxlength="12" required>
-                </p>
+                    <p>
+                        <label for="clave"
+                            >Contraseña (6 a 12 caracteres):</label
+                        >
+                        <input
+                            type="password"
+                            id="clave"
+                            name="clave"
+                            minlength="6"
+                            maxlength="12"
+                            required
+                        />
+                    </p>
 
-                <!-- type="number" solo acepta números; min y max definen el rango permitido. -->
-                <p>
-                    <label for="semestre">Semestre:</label>
-                    <input type="number" id="semestre" name="semestre" min="1" max="10">
-                </p>
+                    <!-- type="number" solo acepta números; min y max definen el rango permitido. -->
+                    <p>
+                        <label for="semestre">Semestre:</label>
+                        <input
+                            type="number"
+                            id="semestre"
+                            name="semestre"
+                            min="1"
+                            max="10"
+                        />
+                    </p>
 
-                <!-- type="date" muestra un calendario. -->
-                <p>
-                    <label for="nacimiento">Fecha de nacimiento:</label>
-                    <input type="date" id="nacimiento" name="nacimiento">
-                </p>
+                    <!-- type="date" muestra un calendario. -->
+                    <p>
+                        <label for="nacimiento">Fecha de nacimiento:</label>
+                        <input type="date" id="nacimiento" name="nacimiento" />
+                    </p>
 
-                <!-- pattern valida con una expresión regular: aquí, exactamente 10 dígitos.
+                    <!-- pattern valida con una expresión regular: aquí, exactamente 10 dígitos.
                      title explica la regla cuando el dato no la cumple. -->
-                <p>
-                    <label for="celular">Celular:</label>
-                    <input type="tel" id="celular" name="celular" pattern="[0-9]{10}" title="10 dígitos, sin espacios">
-                </p>
-            </fieldset>
+                    <p>
+                        <label for="celular">Celular:</label>
+                        <input
+                            type="tel"
+                            id="celular"
+                            name="celular"
+                            pattern="[0-9]{10}"
+                            title="10 dígitos, sin espacios"
+                        />
+                    </p>
+                </fieldset>
 
-            <fieldset>
-                <legend>Preferencias</legend>
+                <fieldset>
+                    <legend>Preferencias</legend>
 
-                <!-- ============ RADIO: elegir UNA opción ============
+                    <!-- ============ RADIO: elegir UNA opción ============
                      Todas las opciones comparten el MISMO name: así el navegador sabe que son
                      del mismo grupo y solo deja marcar una.
                      value: lo que se envía si esa opción está marcada.
                      Si el input va DENTRO del label, no hace falta for/id. -->
-                <p>Jornada:</p>
-                <label><input type="radio" name="jornada" value="diurna" required> Diurna</label>
-                <label><input type="radio" name="jornada" value="nocturna"> Nocturna</label>
+                    <p>Jornada:</p>
+                    <label
+                        ><input
+                            type="radio"
+                            name="jornada"
+                            value="diurna"
+                            required
+                        />
+                        Diurna</label
+                    >
+                    <label
+                        ><input type="radio" name="jornada" value="nocturna" />
+                        Nocturna</label
+                    >
 
-                <!-- ============ CHECKBOX: elegir VARIAS opciones ============
+                    <!-- ============ CHECKBOX: elegir VARIAS opciones ============
                      checked deja una opción marcada por defecto. -->
-                <p>¿Qué temas te interesan?</p>
-                <label><input type="checkbox" name="temas" value="html" checked> HTML</label>
-                <label><input type="checkbox" name="temas" value="css"> CSS</label>
-                <label><input type="checkbox" name="temas" value="javascript"> JavaScript</label>
+                    <p>¿Qué temas te interesan?</p>
+                    <label
+                        ><input
+                            type="checkbox"
+                            name="temas"
+                            value="html"
+                            checked
+                        />
+                        HTML</label
+                    >
+                    <label
+                        ><input type="checkbox" name="temas" value="css" />
+                        CSS</label
+                    >
+                    <label
+                        ><input
+                            type="checkbox"
+                            name="temas"
+                            value="javascript"
+                        />
+                        JavaScript</label
+                    >
 
-                <!-- ============ SELECT: lista desplegable ============
+                    <!-- ============ SELECT: lista desplegable ============
                      Ideal cuando hay muchas opciones y solo se elige una.
                      La primera opción con value="" obliga a elegir si el select es required. -->
-                <p>
-                    <label for="programa">Programa académico:</label>
-                    <select id="programa" name="programa" required>
-                        <option value="">-- Selecciona --</option>
-                        <option value="sistemas">Ingeniería de Sistemas</option>
-                        <option value="electronica">Ingeniería Electrónica</option>
-                        <option value="industrial">Ingeniería Industrial</option>
-                    </select>
-                </p>
-            </fieldset>
+                    <p>
+                        <label for="programa">Programa académico:</label>
+                        <select id="programa" name="programa" required>
+                            <option value="">-- Selecciona --</option>
+                            <option value="sistemas">
+                                Ingeniería de Sistemas
+                            </option>
+                            <option value="electronica">
+                                Ingeniería Electrónica
+                            </option>
+                            <option value="industrial">
+                                Ingeniería Industrial
+                            </option>
+                        </select>
+                    </p>
+                </fieldset>
 
-            <fieldset>
-                <legend>Información adicional</legend>
+                <fieldset>
+                    <legend>Información adicional</legend>
 
-                <!-- type="file" permite adjuntar un archivo.
+                    <!-- type="file" permite adjuntar un archivo.
                      accept limita los tipos permitidos (aquí, solo imágenes). -->
-                <p>
-                    <label for="foto">Foto de perfil:</label>
-                    <input type="file" id="foto" name="foto" accept="image/*">
-                </p>
+                    <p>
+                        <label for="foto">Foto de perfil:</label>
+                        <input
+                            type="file"
+                            id="foto"
+                            name="foto"
+                            accept="image/*"
+                        />
+                    </p>
 
-                <!-- <textarea>: texto de varias líneas. NO es vacío: tiene etiqueta de cierre.
+                    <!-- <textarea>: texto de varias líneas. NO es vacío: tiene etiqueta de cierre.
                      rows define cuántas líneas se ven. -->
+                    <p>
+                        <label for="motivacion">¿Por qué quieres unirte?</label
+                        ><br />
+                        <textarea
+                            id="motivacion"
+                            name="motivacion"
+                            rows="4"
+                            cols="40"
+                        ></textarea>
+                    </p>
+                </fieldset>
+
+                <!-- type="submit" envía el formulario. type="reset" borra todos los campos. -->
                 <p>
-                    <label for="motivacion">¿Por qué quieres unirte?</label><br>
-                    <textarea id="motivacion" name="motivacion" rows="4" cols="40"></textarea>
+                    <button type="submit">Enviar inscripción</button>
+                    <button type="reset">Limpiar</button>
                 </p>
-            </fieldset>
+            </form>
 
-            <!-- type="submit" envía el formulario. type="reset" borra todos los campos. -->
-            <p>
-                <button type="submit">Enviar inscripción</button>
-                <button type="reset">Limpiar</button>
-            </p>
-
-        </form>
-
-        <!--
+            <!--
           ================================================================
           ⚠ ERRORES COMUNES
             - Olvidar name: el dato nunca se envía.
@@ -168,9 +243,6 @@
             - Investiga: method="post" con enctype="multipart/form-data" (para enviar archivos),
               <datalist>, los tipos color, range, url y time, y el atributo autocomplete.
           ================================================================
-        -->
-
-    </main>
-
-</body>
+        --></main>
+    </body>
 </html>

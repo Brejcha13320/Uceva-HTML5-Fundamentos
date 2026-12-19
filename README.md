@@ -25,16 +25,16 @@ HTML-Practica/
 
 ## Módulos
 
-| # | Módulo | Lo esencial |
-|---|--------|-------------|
-| 1 | [Estructura base y texto](Modules/01-estructura-y-texto.html) | `DOCTYPE`, `head`, `meta`, `h1`–`h6`, `p`, `strong`, `em`, `br`, `hr`, entidades |
-| 2 | [Listas](Modules/02-listas.html) | `ul`, `ol`, `li`, listas anidadas |
-| 3 | [Enlaces e imágenes](Modules/03-enlaces-e-imagenes.html) | Rutas relativas y absolutas, anclas, `target`, `img`, `alt`, `figure` |
-| 4 | [Tablas](Modules/04-tablas.html) | `caption`, `thead`, `tbody`, `tfoot`, `scope`, `colspan`, `rowspan` |
-| 5 | [Formularios](Modules/05-formularios.html) | `form`, `label`, `name`, tipos de `input`, `radio`, `checkbox`, `select`, `textarea`, validación nativa |
-| 6 | [div, span, class e id](Modules/06-div-span-class-id.html) | Bloque y en línea, `div`, `span`, `class`, `id`, cuándo usar cada uno |
-| 7 | [HTML semántico](Modules/07-html-semantico.html) | `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`, `time`, `blockquote`, `details` |
-| 8 | [Multimedia](Modules/08-multimedia.html) | `video`, `audio`, `iframe` |
+| #   | Módulo                                                        | Lo esencial                                                                                             |
+| --- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| 1   | [Estructura base y texto](Modules/01-estructura-y-texto.html) | `DOCTYPE`, `head`, `meta`, `h1`–`h6`, `p`, `strong`, `em`, `br`, `hr`, entidades                        |
+| 2   | [Listas](Modules/02-listas.html)                              | `ul`, `ol`, `li`, listas anidadas                                                                       |
+| 3   | [Enlaces e imágenes](Modules/03-enlaces-e-imagenes.html)      | Rutas relativas y absolutas, anclas, `target`, `img`, `alt`, `figure`                                   |
+| 4   | [Tablas](Modules/04-tablas.html)                              | `caption`, `thead`, `tbody`, `tfoot`, `scope`, `colspan`, `rowspan`                                     |
+| 5   | [Formularios](Modules/05-formularios.html)                    | `form`, `label`, `name`, tipos de `input`, `radio`, `checkbox`, `select`, `textarea`, validación nativa |
+| 6   | [div, span, class e id](Modules/06-div-span-class-id.html)    | Bloque y en línea, `div`, `span`, `class`, `id`, cuándo usar cada uno                                   |
+| 7   | [HTML semántico](Modules/07-html-semantico.html)              | `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`, `time`, `blockquote`, `details`       |
+| 8   | [Multimedia](Modules/08-multimedia.html)                      | `video`, `audio`, `iframe`                                                                              |
 
 Recorre los módulos en orden: cada uno se apoya en los anteriores.
 
@@ -50,7 +50,7 @@ Cada módulo es un documento HTML5 válido y comentado. Los comentarios explican
 1. Clona el repositorio o descarga el ZIP.
 2. Abre la carpeta `HTML-Practica` en [Visual Studio Code](https://code.visualstudio.com/).
 3. Instala la extensión **Live Server**.
-4. Abre cualquier módulo con clic derecho → *Open with Live Server*.
+4. Abre cualquier módulo con clic derecho → _Open with Live Server_.
 5. Pon VS Code y el navegador lado a lado: cada vez que guardes, el navegador se actualiza solo.
 
 Un buen ejercicio de repaso: cambia algo en el código de un módulo, guarda y observa qué pasa en el navegador.
@@ -59,12 +59,12 @@ Un buen ejercicio de repaso: cambia algo en el código de un módulo, guarda y o
 
 En [`Tasks/taller.html`](Tasks/taller.html) está el taller **Mi portafolio académico**: un mini sitio de 4 páginas enlazadas.
 
-| Página | Archivo | Módulos que aplica |
-|--------|---------|--------------------|
-| Inicio | `index.html` | 1 · 2 · 3 · 6 |
-| Mi horario | `horario.html` | 4 |
-| Inscripción | `inscripcion.html` | 5 |
-| Blog | `blog.html` | 7 · 8 |
+| Página      | Archivo            | Módulos que aplica |
+| ----------- | ------------------ | ------------------ |
+| Inicio      | `index.html`       | 1 · 2 · 3 · 6      |
+| Mi horario  | `horario.html`     | 4                  |
+| Inscripción | `inscripcion.html` | 5                  |
+| Blog        | `blog.html`        | 7 · 8              |
 
 Allí encontrarás los requisitos de cada página, la forma de entrega, la rúbrica de evaluación y un reto opcional.
 
