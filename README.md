@@ -20,7 +20,7 @@ HTML-Practica/
 │   ├── 08-multimedia.html
 │   └── img/                        Imágenes de ejemplo de los módulos
 └── Tasks/
-    └── taller-html.html            Taller evaluable con su rúbrica
+    └── taller.html                 Taller evaluable con su rúbrica
 ```
 
 ## Módulos
