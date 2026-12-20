@@ -91,3 +91,7 @@ Los ejemplos de audio y video del módulo 8 también necesitan internet: usan ar
 ## Autor
 
 Jesus David Mejia Vergara · Docente de Programación Web 1 · Facultad de Ingenierías, UCEVA.
+
+## Créditos
+
+- Favicon: logo de HTML5 por [W3C](https://www.w3.org/html/logo/), bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
